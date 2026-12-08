@@ -1,5 +1,22 @@
 # RoadSight
 
+## Final 1,000-image experiment
+
+The final full-frame evaluation used YOLOv8n at 640 pixels with a bicycle confidence cutoff of 0.30 and a motorcycle cutoff of 0.20. A correct detection required a same-class match with IoU of at least 0.50.
+
+| Subset | Class | Found / labeled | False boxes |
+| --- | --- | ---: | ---: |
+| Daytime validation (39 photos) | Bicycle | 3 / 23 | 5 |
+| Daytime validation (39 photos) | Motorcycle | 1 / 3 | 0 |
+| Nighttime held-out (20 photos) | Bicycle | 2 / 4 | 0 |
+| Nighttime held-out (20 photos) | Motorcycle | 3 / 8 | 0 |
+
+The nighttime test contained ten scenes with labeled vehicles and ten without. Five of eight labeled motorcycles were missed. The sections below describe the earlier viewer and its crop experiments.
+
+- [Evaluation CSVs, training settings, curves and detection examples](experiments/roadsight_night_10002/)
+- [Project datasets and checkpoints on Google Drive](https://drive.google.com/drive/folders/1fsJbFJnAjHi-_60LGIPe_VguuYFXVRe2). The evaluated weights are at `runs/roadsight_night_10002/weights/best.pt` inside this folder.
+
+
 RoadSight highlights bicycles and motorcycles in nighttime road photos. A distant bicycle may occupy only a few pixels beside a brightly lit truck. The viewer lets you inspect the full scene and optionally search four closer views for vehicles the first pass missed. It displays the original photo alongside the predictions and saves the annotated image.
 
 ## Run the photo viewer

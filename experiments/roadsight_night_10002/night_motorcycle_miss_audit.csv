@@ -1,0 +1,6 @@
+photo,motorcycle,outcome,predicted_class,confidence,IoU
+b44a7e5f-37c27ba5.jpg,1,Found at viewer cutoff,motorcycle,0.788,0.951
+bc709acb-5b7fbd2f.jpg,1,Closest overlap is a bicycle box,bicycle,0.023,0.712
+b4620633-1c10abdb.jpg,1,Closest overlap is a motorcycle box,motorcycle,0.094,0.443
+c1f8d9b3-343f4798.jpg,1,Found at viewer cutoff,motorcycle,0.215,0.66
+c3de5a74-899efae7.jpg,1,No overlapping prediction at confidence 0.01 or above,none,,0.0
