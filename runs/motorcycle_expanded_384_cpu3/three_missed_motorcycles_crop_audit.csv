@@ -1,0 +1,4 @@
+photo,matching_crop_box,best_overlap_IoU,confidence_of_overlapping_box
+bc709acb-5b7fbd2f.jpg,yes,0.724,0.167
+b4620633-1c10abdb.jpg,no,0.0,
+c3de5a74-899efae7.jpg,no,0.0,

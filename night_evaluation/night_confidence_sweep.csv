@@ -1,0 +1,13 @@
+model,input,cutoff,targets,hits,false_alarms,recall_pct
+baseline,original,0.25,16,0,0,0.0
+baseline,original,0.1,16,0,0,0.0
+baseline,original,0.05,16,0,0,0.0
+baseline,selective,0.25,16,0,0,0.0
+baseline,selective,0.1,16,0,0,0.0
+baseline,selective,0.05,16,0,1,0.0
+brightness_aug,original,0.25,16,0,0,0.0
+brightness_aug,original,0.1,16,0,0,0.0
+brightness_aug,original,0.05,16,0,1,0.0
+brightness_aug,selective,0.25,16,0,0,0.0
+brightness_aug,selective,0.1,16,0,0,0.0
+brightness_aug,selective,0.05,16,0,1,0.0

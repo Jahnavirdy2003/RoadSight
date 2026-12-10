@@ -1,0 +1,3 @@
+viewer label,labeled vehicles,vehicles found,vehicles missed,false alerts,precision (%),recall (%)
+Bicycle or motorcycle,10,4,6,16,20.0,40.0
+Two-wheeler,10,4,6,16,20.0,40.0

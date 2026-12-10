@@ -1,0 +1,11 @@
+image,vehicle,outcome,width_px,height_px,area_px2
+c3de5a74-899efae7.jpg,motorcycle,"Missed, no overlap",7.0,10.0,70
+bedbeb83-fe19f8c6.jpg,bicycle,"Missed, no overlap",9.2,15.4,141
+bc709acb-5b7fbd2f.jpg,motorcycle,"Missed, no overlap",14.1,16.8,238
+b6592e95-6e497868.jpg,bicycle,"Missed, no overlap",41.2,29.1,1199
+ba8df917-d4cd5e36.jpg,bicycle,"Missed, some overlap",46.8,29.3,1372
+c1f8d9b3-343f4798.jpg,motorcycle,Found,40.2,35.2,1415
+b4620633-1c10abdb.jpg,motorcycle,"Missed, no overlap",64.3,28.1,1804
+b44a7e5f-37c27ba5.jpg,motorcycle,Found,56.7,34.0,1929
+bed3db3f-f0ce3c29.jpg,bicycle,Found,42.2,69.1,2918
+b6c771db-a92c32e3.jpg,bicycle,Found,122.4,122.7,15021

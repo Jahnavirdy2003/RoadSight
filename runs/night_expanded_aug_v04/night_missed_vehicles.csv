@@ -1,0 +1,7 @@
+image,missed_vehicle,best_overlapping_prediction,confidence,IoU
+ba8df917-d4cd5e36.jpg,bicycle,bicycle,0.14294101297855377,0.4475474826376305
+b6592e95-6e497868.jpg,bicycle,none overlapping,,0.0
+bc709acb-5b7fbd2f.jpg,motorcycle,none overlapping,,0.0
+b4620633-1c10abdb.jpg,motorcycle,none overlapping,,0.0
+bedbeb83-fe19f8c6.jpg,bicycle,none overlapping,,0.0
+c3de5a74-899efae7.jpg,motorcycle,none overlapping,,0.0

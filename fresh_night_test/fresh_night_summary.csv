@@ -1,0 +1,4 @@
+mode,vehicles_found,bicycles_found,motorcycles_found,vehicles_missed,false_boxes,negative_scenes_with_alert
+Full frame,3,2,1,9,11,2
+Crops 0.15 + full,4,3,1,8,17,4
+Crops 0.25 + full,3,2,1,9,14,4

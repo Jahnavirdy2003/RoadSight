@@ -1,0 +1,7 @@
+model,class,targets,original_hits,missed,original_fp,recall_pct
+previous_aug,rider,6,0,6,0,0.0
+previous_aug,bicycle,5,0,5,0,0.0
+previous_aug,motorcycle,5,0,5,0,0.0
+night_expanded,rider,6,2,4,2,33.3
+night_expanded,bicycle,5,0,5,0,0.0
+night_expanded,motorcycle,5,0,5,2,0.0

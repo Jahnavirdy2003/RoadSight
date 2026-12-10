@@ -1,0 +1,21 @@
+image,prediction,confidence,best_same_class_iou,outcome
+b3dc64cd-37f9c22d.jpg,bicycle,0.217,0.0,Little or no overlap with a same-class label
+b3dc64cd-37f9c22d.jpg,motorcycle,0.151,0.0,Little or no overlap with a same-class label
+ba8df917-d4cd5e36.jpg,bicycle,0.143,0.448,Partial overlap with a same-class label
+b6592e95-6e497868.jpg,bicycle,0.153,0.0,Little or no overlap with a same-class label
+b6592e95-6e497868.jpg,motorcycle,0.151,0.0,Little or no overlap with a same-class label
+b6592e95-6e497868.jpg,bicycle,0.124,0.0,Little or no overlap with a same-class label
+b44a7e5f-37c27ba5.jpg,motorcycle,0.181,0.68,Correct detection
+b6c771db-a92c32e3.jpg,motorcycle,0.518,0.0,Little or no overlap with a same-class label
+b6c771db-a92c32e3.jpg,motorcycle,0.346,0.0,Little or no overlap with a same-class label
+b6c771db-a92c32e3.jpg,bicycle,0.152,0.142,Partial overlap with a same-class label
+b6c771db-a92c32e3.jpg,motorcycle,0.144,0.0,Little or no overlap with a same-class label
+b6c771db-a92c32e3.jpg,bicycle,0.12,0.62,Correct detection
+b6c771db-a92c32e3.jpg,bicycle,0.109,0.258,Partial overlap with a same-class label
+c1f8d9b3-343f4798.jpg,motorcycle,0.229,0.649,Correct detection
+c1f8d9b3-343f4798.jpg,bicycle,0.173,0.0,Little or no overlap with a same-class label
+bed3db3f-f0ce3c29.jpg,motorcycle,0.193,0.0,Little or no overlap with a same-class label
+bed3db3f-f0ce3c29.jpg,bicycle,0.167,0.594,Correct detection
+bed3db3f-f0ce3c29.jpg,bicycle,0.126,0.0,Little or no overlap with a same-class label
+bed3db3f-f0ce3c29.jpg,bicycle,0.105,0.0,Little or no overlap with a same-class label
+c3de5a74-899efae7.jpg,motorcycle,0.106,0.0,Little or no overlap with a same-class label

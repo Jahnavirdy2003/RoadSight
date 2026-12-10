@@ -1,0 +1,61 @@
+mode,image,vehicles_found,bicycles_found,motorcycles_found,vehicles_missed,false_boxes,negative_scenes_with_alert
+Full frame,bd67113a-5b83fcdb,0,0,0,0,0,0
+Crops 0.15 + full,bd67113a-5b83fcdb,0,0,0,0,1,1
+Crops 0.25 + full,bd67113a-5b83fcdb,0,0,0,0,1,1
+Full frame,c7776076-95aab855,0,0,0,0,0,0
+Crops 0.15 + full,c7776076-95aab855,0,0,0,0,0,0
+Crops 0.25 + full,c7776076-95aab855,0,0,0,0,0,0
+Full frame,bd9d3b75-78d7026c,0,0,0,0,0,0
+Crops 0.15 + full,bd9d3b75-78d7026c,0,0,0,0,0,0
+Crops 0.25 + full,bd9d3b75-78d7026c,0,0,0,0,0,0
+Full frame,bd92f6ee-8128cb11,0,0,0,0,1,1
+Crops 0.15 + full,bd92f6ee-8128cb11,0,0,0,0,1,1
+Crops 0.25 + full,bd92f6ee-8128cb11,0,0,0,0,1,1
+Full frame,bfe8b400-befb1a30,0,0,0,0,0,0
+Crops 0.15 + full,bfe8b400-befb1a30,0,0,0,0,0,0
+Crops 0.25 + full,bfe8b400-befb1a30,0,0,0,0,0,0
+Full frame,b3d46fca-a69e8189,0,0,0,0,1,1
+Crops 0.15 + full,b3d46fca-a69e8189,0,0,0,0,2,1
+Crops 0.25 + full,b3d46fca-a69e8189,0,0,0,0,2,1
+Full frame,c43eaa20-ee66c295,0,0,0,0,0,0
+Crops 0.15 + full,c43eaa20-ee66c295,0,0,0,0,1,1
+Crops 0.25 + full,c43eaa20-ee66c295,0,0,0,0,1,1
+Full frame,c8b528fd-f3a72223,0,0,0,0,0,0
+Crops 0.15 + full,c8b528fd-f3a72223,0,0,0,0,0,0
+Crops 0.25 + full,c8b528fd-f3a72223,0,0,0,0,0,0
+Full frame,c88144fc-d2606369,0,0,0,0,0,0
+Crops 0.15 + full,c88144fc-d2606369,0,0,0,0,0,0
+Crops 0.25 + full,c88144fc-d2606369,0,0,0,0,0,0
+Full frame,c993615f-c333ae32,0,0,0,0,0,0
+Crops 0.15 + full,c993615f-c333ae32,0,0,0,0,0,0
+Crops 0.25 + full,c993615f-c333ae32,0,0,0,0,0,0
+Full frame,c39dc2ff-4399acc0,0,0,0,1,1,0
+Crops 0.15 + full,c39dc2ff-4399acc0,0,0,0,1,2,0
+Crops 0.25 + full,c39dc2ff-4399acc0,0,0,0,1,1,0
+Full frame,c95c7aac-4af0d339,1,1,0,0,3,0
+Crops 0.15 + full,c95c7aac-4af0d339,1,1,0,0,3,0
+Crops 0.25 + full,c95c7aac-4af0d339,1,1,0,0,3,0
+Full frame,c58bb853-256a6c3e,0,0,0,1,1,0
+Crops 0.15 + full,c58bb853-256a6c3e,1,1,0,0,1,0
+Crops 0.25 + full,c58bb853-256a6c3e,0,0,0,1,1,0
+Full frame,b3acb0a1-f459ea19,1,0,1,1,0,0
+Crops 0.15 + full,b3acb0a1-f459ea19,1,0,1,1,0,0
+Crops 0.25 + full,b3acb0a1-f459ea19,1,0,1,1,0,0
+Full frame,be6b4502-e0c95034,0,0,0,1,0,0
+Crops 0.15 + full,be6b4502-e0c95034,0,0,0,1,0,0
+Crops 0.25 + full,be6b4502-e0c95034,0,0,0,1,0,0
+Full frame,c3968de8-21d6c364,0,0,0,1,1,0
+Crops 0.15 + full,c3968de8-21d6c364,0,0,0,1,1,0
+Crops 0.25 + full,c3968de8-21d6c364,0,0,0,1,1,0
+Full frame,ba4fbdd7-43dccdf9,0,0,0,1,0,0
+Crops 0.15 + full,ba4fbdd7-43dccdf9,0,0,0,1,0,0
+Crops 0.25 + full,ba4fbdd7-43dccdf9,0,0,0,1,0,0
+Full frame,c55f5f07-1d069cfd,0,0,0,2,1,0
+Crops 0.15 + full,c55f5f07-1d069cfd,0,0,0,2,1,0
+Crops 0.25 + full,c55f5f07-1d069cfd,0,0,0,2,1,0
+Full frame,c83d3fa4-c385cce0,0,0,0,1,0,0
+Crops 0.15 + full,c83d3fa4-c385cce0,0,0,0,1,0,0
+Crops 0.25 + full,c83d3fa4-c385cce0,0,0,0,1,0,0
+Full frame,bcf55067-c58fe85b,1,1,0,0,2,0
+Crops 0.15 + full,bcf55067-c58fe85b,1,1,0,0,4,0
+Crops 0.25 + full,bcf55067-c58fe85b,1,1,0,0,2,0

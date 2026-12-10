@@ -1,0 +1,3 @@
+mode,vehicles_found,vehicles_missed,false_boxes,smallest_three_found
+Full frame,4,6,16,0
+Full frame + crops,7,3,33,2

@@ -1,0 +1,5 @@
+model,vehicle,targets,found,missed,false_boxes,recall_pct
+Previous (210 train),bicycle,23,0,23,2,0.0
+Previous (210 train),motorcycle,3,0,3,0,0.0
+Expanded (334 train),bicycle,23,3,20,6,13.0
+Expanded (334 train),motorcycle,3,1,2,0,33.3

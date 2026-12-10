@@ -1,0 +1,7 @@
+model,class,targets,original_hits,selective_hits,recovered,lost,original_fp,selective_fp
+baseline,rider,6,0,0,0,0,0,0
+baseline,bicycle,5,0,0,0,0,0,0
+baseline,motorcycle,5,0,0,0,0,0,0
+brightness_aug,rider,6,0,0,0,0,0,0
+brightness_aug,bicycle,5,0,0,0,0,0,0
+brightness_aug,motorcycle,5,0,0,0,0,0,0

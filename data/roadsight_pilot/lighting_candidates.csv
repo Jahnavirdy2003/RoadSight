@@ -1,0 +1,25 @@
+split,lighting,image,annotation_path,classes
+train,dawn/dusk,03b8bba0-023c23ad,data/labels/100k/train/shard_000/03b8bba0-023c23ad.json,bicycle
+train,dawn/dusk,1651e532-a777196c,data/labels/100k/train/shard_001/1651e532-a777196c.json,"motorcycle, rider"
+train,dawn/dusk,3146bfe6-b770c84f,data/labels/100k/train/shard_002/3146bfe6-b770c84f.json,bicycle
+train,dawn/dusk,38ebbd50-1a18ef77,data/labels/100k/train/shard_002/38ebbd50-1a18ef77.json,"bicycle, rider"
+train,dawn/dusk,455a19db-0dbf4040,data/labels/100k/train/shard_003/455a19db-0dbf4040.json,"bicycle, rider"
+train,dawn/dusk,4fa3cff9-3b212d32,data/labels/100k/train/shard_003/4fa3cff9-3b212d32.json,"bicycle, rider"
+train,dawn/dusk,6bde73e2-d1c7a923,data/labels/100k/train/shard_005/6bde73e2-d1c7a923.json,"bicycle, rider"
+train,dawn/dusk,739da56e-90202988,data/labels/100k/train/shard_005/739da56e-90202988.json,"motorcycle, rider"
+train,dawn/dusk,6604bfc2-1fb76a08,data/labels/100k/train/shard_005/6604bfc2-1fb76a08.json,motorcycle
+train,dawn/dusk,811d7f3d-ea667803,data/labels/100k/train/shard_006/811d7f3d-ea667803.json,"motorcycle, rider"
+val,night,ba8df917-d4cd5e36,data/labels/100k/val/shard_000/ba8df917-d4cd5e36.json,"bicycle, rider"
+val,dawn/dusk,b6ea1520-1c9df539,data/labels/100k/val/shard_000/b6ea1520-1c9df539.json,"bicycle, rider"
+val,night,b6592e95-6e497868,data/labels/100k/val/shard_000/b6592e95-6e497868.json,bicycle
+val,night,b44a7e5f-37c27ba5,data/labels/100k/val/shard_000/b44a7e5f-37c27ba5.json,"motorcycle, rider"
+val,dawn/dusk,b2ae0446-4b0bfda7,data/labels/100k/val/shard_000/b2ae0446-4b0bfda7.json,motorcycle
+val,night,b6c771db-a92c32e3,data/labels/100k/val/shard_000/b6c771db-a92c32e3.json,"bicycle, rider"
+val,night,bc709acb-5b7fbd2f,data/labels/100k/val/shard_000/bc709acb-5b7fbd2f.json,motorcycle
+val,night,b4620633-1c10abdb,data/labels/100k/val/shard_000/b4620633-1c10abdb.json,motorcycle
+val,night,c1f8d9b3-343f4798,data/labels/100k/val/shard_001/c1f8d9b3-343f4798.json,motorcycle
+val,night,bedbeb83-fe19f8c6,data/labels/100k/val/shard_001/bedbeb83-fe19f8c6.json,"bicycle, rider"
+val,night,bed3db3f-f0ce3c29,data/labels/100k/val/shard_001/bed3db3f-f0ce3c29.json,"bicycle, rider"
+val,night,c3de5a74-899efae7,data/labels/100k/val/shard_001/c3de5a74-899efae7.json,"motorcycle, rider"
+val,dawn/dusk,c7f36d03-c8418294,data/labels/100k/val/shard_001/c7f36d03-c8418294.json,"bicycle, rider"
+val,dawn/dusk,c15c29a5-f475b344,data/labels/100k/val/shard_001/c15c29a5-f475b344.json,bicycle

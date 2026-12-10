@@ -1,0 +1,7 @@
+cutoff,class,targets,hits,missed,false_alarms
+0.25,bicycle,5,0,5,0
+0.25,motorcycle,5,0,5,2
+0.1,bicycle,5,2,3,9
+0.1,motorcycle,5,2,3,7
+0.05,bicycle,5,2,3,25
+0.05,motorcycle,5,2,3,12

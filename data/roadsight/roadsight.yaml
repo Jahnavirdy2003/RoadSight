@@ -1,0 +1,7 @@
+path: /content/drive/MyDrive/RoadSight_Phase3/data/roadsight
+train: images/train
+val: images/val
+names:
+  0: rider
+  1: bicycle
+  2: motorcycle

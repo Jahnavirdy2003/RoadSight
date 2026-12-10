@@ -1,0 +1,5 @@
+crop_cutoff,vehicles_found,false_boxes,smallest_three_found
+0.1,7,33,2
+0.15,7,29,2
+0.2,6,22,1
+0.25,6,18,1

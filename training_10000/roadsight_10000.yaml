@@ -1,0 +1,7 @@
+path: /content/drive/MyDrive/RoadSight_Phase3/training_10000
+train: /content/drive/MyDrive/RoadSight_Phase3/training_10000/train_10000.txt
+val: /content/drive/MyDrive/RoadSight_Phase3/training_10000/val_74.txt
+names:
+  0: rider
+  1: bicycle
+  2: motorcycle

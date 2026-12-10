@@ -1,0 +1,7 @@
+path: /content/drive/MyDrive/RoadSight_Phase3/motorcycle_training_expansion
+train: train.txt
+val: val.txt
+names:
+  0: rider
+  1: bicycle
+  2: motorcycle
