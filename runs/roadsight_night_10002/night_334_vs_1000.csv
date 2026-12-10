@@ -1,0 +1,5 @@
+model,vehicle,targets,found,missed,false_alerts,recall_pct
+Previous (334 train),bicycle,5,2,3,9,40.0
+Previous (334 train),motorcycle,5,2,3,7,40.0
+New (1000 train),bicycle,5,4,1,20,80.0
+New (1000 train),motorcycle,5,2,3,8,40.0
