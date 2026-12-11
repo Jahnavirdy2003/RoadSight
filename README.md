@@ -5,7 +5,7 @@ Jahnavi Reddy Poddutoori · CS 5330, Pattern Recognition and Computer Vision · 
 
 RoadSight asks whether a detector can recover small two-wheelers in dark road photos, and what it costs to recover one more vehicle. The project compares brightness augmentation during training, selective brightening before inference, full-frame detection, and an optional search over overlapping crops. It includes labeled images, training lists, YOLO checkpoints, per-photo evaluations, and a Colab viewer.
 
-On 20 held-out nighttime photos, the **1,000-image YOLOv8n model** found **2 of 4 bicycles and 3 of 8 motorcycles** with zero unmatched boxes at the selected class cutoffs. The interactive viewer uses an earlier **334-image checkpoint** and more permissive thresholds so users can inspect candidates and compare crop behavior. Keep the checkpoint, threshold, and evaluation set together when interpreting a result.
+On 20 held-out nighttime photos, increasing YOLOv8n training from 1,000 to 10,000 images raised bicycle detections from 2/4 to 3/4. Both models found 3/8 motorcycles and produced zero false vehicle boxes. In daylight the larger model also found one additional bicycle, but produced five false motorcycle boxes. The interactive viewer uses the earlier 334-image checkpoint and its own thresholds.
 
 [Open the viewer in Colab](https://colab.research.google.com/github/Jahnavirdy2003/RoadSight/blob/main/RoadSight_Viewer.ipynb) · [Browse trained models](runs/) · [Inspect the held-out evaluation](runs/roadsight_night_10002/held_out_night_full_frame_class_cutoffs.csv)
 
@@ -100,9 +100,39 @@ The evaluation used [these weights](runs/roadsight_night_10002/weights/best.pt),
 | 334 to 384 training images | On the nighttime development comparison, the 334-image model found 2/5 bicycles and 2/5 motorcycles. The 384-image model found 0/5 bicycles and 2/5 motorcycles. [Comparison](runs/motorcycle_expanded_384_cpu3/night_334_vs_384.csv) |
 | RoadSight and pretrained detectors | On five development motorcycles, RoadSight found two with seven false motorcycle alerts. Pretrained YOLOv8n found zero with five false alerts. Pretrained YOLOv8s found one with one false alert. [Development results](motorcycle_comparison/development_summary.csv) |
 | 1,000 to 2,000 training images | At fixed cutoffs on the night validation set, bicycle hits went from 3/5 to 2/5 and false bicycle boxes from 2 to 7. Both models found 2/5 motorcycles, with false motorcycle boxes increasing from 4 to 6. [Fixed-cutoff comparison](runs/roadsight_night_2000/night_val_1000_vs_2000_fixed_cutoffs.csv) |
-| 10,000-image training run | The configuration specifies YOLOv8n, input size 640, batch size 16, and a target of 60 epochs. The archived log ends at epoch 10 with validation precision 0.455, recall 0.208, mAP50 0.232, and mAP50–95 0.096. These are aggregate validation metrics. [Training log](runs/roadsight_yolov8n_10000_e60/results.csv) · [Configuration and checkpoints](runs/roadsight_yolov8n_10000_e60/) |
+| 10,000-image training run | YOLOv8n completed 60 epochs in Colab using 640-pixel inputs and a configured batch size of 16. The [repository training log](runs/roadsight_yolov8n_10000_e60/results.csv) is an earlier snapshot through epoch 10. The completed-run results below come from the Colab evaluation of the best checkpoint saved in Drive. |
 
 The development comparisons informed model and threshold choices. The held-out table above reports a separate assessment on fresh nighttime scenes. With only four labeled bicycles there, recovering one additional bicycle moves bicycle recall by 25 percentage points. The project demonstrates still-image inspection and does not establish reliability for driving decisions.
+
+## Completed 10,000-image experiment
+
+After epoch 60, Ultralytics evaluated the best checkpoint on 74 validation images containing 59 labeled objects. Across rider, bicycle, and motorcycle classes, precision was 68.8%, recall was 34.4%, mAP50 was 41.6%, and mAP50–95 was 22.8%. The following comparison counts bicycles and motorcycles at fixed confidence cutoffs, so its recall values answer a different question from the aggregate validation metrics.
+
+### Does more training data recover more vehicles?
+
+Both models used full-frame inference at 640 pixels. Confidence cutoffs were 0.30 for bicycles and 0.20 for motorcycles. Each prediction could match one previously unmatched label of the same class at IoU ≥ 0.50.
+
+| Split | Class | Labeled | Found, 1k → 10k | Recall, 1k → 10k | False boxes, 1k → 10k |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Daytime validation, 39 photos | Bicycle | 23 | 3 → 4 | 13.0% → 17.4% | 5 → 2 |
+| Daytime validation, 39 photos | Motorcycle | 3 | 1 → 1 | 33.3% → 33.3% | 0 → 5 |
+| Held-out night, 20 photos | Bicycle | 4 | 2 → 3 | 50.0% → 75.0% | 0 → 0 |
+| Held-out night, 20 photos | Motorcycle | 8 | 3 → 3 | 37.5% → 37.5% | 0 → 0 |
+
+The larger model recovered one additional bicycle in each split. Four labeled bicycles account for the entire nighttime bicycle result, so one hit changes recall by 25 percentage points.
+
+### Does a daytime motorcycle cutoff transfer to night?
+
+The 10k model produced five false daytime motorcycle boxes across four photos at 0.20. In `b6219281-0695c9fd.jpg`, a second prediction on an already matched motorcycle counted as a false box even though its IoU was 0.559. In `b93bd867-726d338b.jpg`, the model assigned confidence 0.595 to a painted cup on a storefront. The one correct daytime detection scored 0.6101.
+
+A sweep on the 39 daytime validation photos selected the lowest tested cutoff that retained the baseline hit and minimized false boxes. The selected cutoff, 0.60, was then applied unchanged to the 20 held-out night photos.
+
+| Motorcycle cutoff | Daytime found / labeled | Daytime false boxes | Night found / labeled | Night false boxes |
+| ---: | ---: | ---: | ---: | ---: |
+| 0.20 | 1/3 | 5 | 3/8 | 0 |
+| 0.60 | 1/3 | 0 | 0/8 | 0 |
+
+At night, the higher cutoff lost one motorcycle in [this scene](fresh_night_test/images/b3acb0a1-f459ea19.jpg) and two in [this scene](fresh_night_test/images/c55f5f07-1d069cfd.jpg). Nighttime motorcycle recall fell from 37.5% to 0%. We retained 0.20 for the nighttime model comparison. The daytime result at 0.60 rests on a single correct prediction in the same split used to select the cutoff.
 
 ## Reproduce or inspect an experiment
 
